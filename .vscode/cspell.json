@@ -5,7 +5,9 @@
   "dictionaries": [],
   "words": [
     "akira",
+    "basebackup",
     "chkconfig",
+    "combinebackup",
     "DBUS",
     "devworks",
     "ESET",
@@ -29,7 +31,8 @@
     "sysdba",
     "sysinit",
     "tmpfiles",
-    "usermod"
+    "usermod",
+    "verifybackup"
   ],
   "ignoreWords": [],
   "import": []
